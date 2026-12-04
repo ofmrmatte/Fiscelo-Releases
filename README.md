@@ -3,8 +3,8 @@
 Canal público de distribuição do aplicativo Fiscelo para Windows.
 Este repositório não contém código-fonte, dados de empresas nem credenciais.
 
-- [Baixar o instalador de avaliação 0.1.17 para Windows x64](https://raw.githubusercontent.com/ofmrmatte/Fiscelo-Releases/main/releases/v0.1.17/Fiscelo-0.1.17-Avaliacao-Windows-x64.exe)
-- [SHA-256 do instalador](https://raw.githubusercontent.com/ofmrmatte/Fiscelo-Releases/main/releases/v0.1.17/Fiscelo-0.1.17-Avaliacao-Windows-x64.exe.sha256)
+- [Baixar o Fiscelo 0.1.18 para Windows x64](https://raw.githubusercontent.com/ofmrmatte/Fiscelo-Releases/main/releases/v0.1.18/Fiscelo-0.1.18-Avaliacao-Windows-x64.exe)
+- [SHA-256 do instalador](https://raw.githubusercontent.com/ofmrmatte/Fiscelo-Releases/main/releases/v0.1.18/Fiscelo-0.1.18-Avaliacao-Windows-x64.exe.sha256)
 
 O instalador de avaliação não tem assinatura Authenticode. O Windows pode
 exibir um aviso. As atualizações pelo aplicativo conferem a assinatura do
